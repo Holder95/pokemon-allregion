@@ -659,6 +659,8 @@ PalletTown_ProfessorOaksLab_EventScript_ReceiveDexScene::
 	msgbox PalletTown_ProfessorOaksLab_Text_OakCatchMonsForDataTakeThese
 	giveitem_msg PalletTown_ProfessorOaksLab_Text_ReceivedFivePokeBalls, ITEM_POKE_BALL, 5
 	msgbox PalletTown_ProfessorOaksLab_Text_OakExplainCatching
+	msgbox PalletTown_ProfessorOaksLab_Text_OakMegaRing
+	giveitem ITEM_MEGA_RING
 	famechecker FAMECHECKER_OAK, 1
 	msgbox PalletTown_ProfessorOaksLab_Text_OakCompleteMonGuideWasMyDream
 	msgbox PalletTown_ProfessorOaksLab_Text_RivalLeaveItToMeGramps
@@ -1655,3 +1657,10 @@ PalletTown_ProfessorOaksLab_Text_RivalIllCompleteThePokedex::
 	.string "ONE ISLAND first…\p"
 	.string "Anyways, I'm outta here!$"
 
+
+PalletTown_ProfessorOaksLab_Text_OakMegaRing::
+	.string "Oh, one more thing!\p"
+	.string "Some POKéMON can MEGA EVOLVE\n"
+	.string "while holding their MEGA STONE.\p"
+	.string "With this MEGA RING, you can\n"
+	.string "unlock that power in battle!$"
